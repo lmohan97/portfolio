@@ -1,6 +1,6 @@
 var img;
 var img2;
-var initials = 'jm'; // your initials
+var initials = 'LM'; // your initials
 var choice = '1'; // starting choice, so it is not empty
 var screenbg = 250; // off white background
 var lastscreenshot = 61; // last screenshot never taken
@@ -50,15 +50,22 @@ function newkeyChoice(toolChoice) { //toolchoice is the key that was pressed
     strokeWeight(5);
     line(mouseX, mouseY, pmouseX, pmouseY);
   } else if (key == '5') { // this tool calls a function
+    stroke(0, 0, 0);
+    strokeWeight(1);
     fill(47, 98, 198);
     rect(mouseX, mouseY, 20, 100)
   } else if (toolChoice == '6') {
     stroke(200);
+    strokeWeight(5);
     line(mouseX, mouseY, pmouseX, pmouseY);
   } else if (toolChoice == '7') {
+    stroke(0, 0, 0);
+    strokeWeight(1);
     fill(127, 53, 190);
     ellipse(mouseX, mouseY, 40, 20);
   } else if (toolChoice == '8') {
+    stroke(0, 0, 0);
+    strokeWeight(1);
     fill(300, 100, 0, 80);
     rect(mouseX, mouseY, 20, 20);
   } else if (toolChoice == '9') {
@@ -76,13 +83,17 @@ function newkeyChoice(toolChoice) { //toolchoice is the key that was pressed
     stroke(0, 0);
     fill(random(255), random(255), random(255), random(255));
     rect(mouseX, mouseY, 50, 50);
-  } else if (toolChoice == 'g' || toolChoice == 'G') { // g places the image we pre-loaded
-    image(img, mouseX, mouseY, 50, 50);
+  //} else if (toolChoice == 'g' || toolChoice == 'G') { // g places the image we pre-loaded
+  //  image(img, mouseX, mouseY, 50, 50);
   } else if (toolChoice == 'm' || toolChoice == 'M') { // m places the image we pre-loaded
-    image(img2, mouseX, mouseY, 50, 50);
-    
+    image(img2, mouseX, mouseY, 60, 60);
+  } else if (toolChoice == 'e' || toolChoice == 'E') {
+    noStroke();
+    fill(screenbg);
+    circle(mouseX, mouseY, 30, 30);
   }
- }
+}
+ 
  
 function testbox(r, g, b) {
 // this is a test function that will show you how you can put your own functions into the sketch
